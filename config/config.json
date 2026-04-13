@@ -1,0 +1,4 @@
+{
+  "logFile": "/logs/app.log",
+  "logMaxSizeMB": 5
+}

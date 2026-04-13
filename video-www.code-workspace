@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../video-www"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"kiroAgent.configureMCP": "Disabled"
+	}
+}
